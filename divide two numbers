@@ -1,0 +1,14 @@
+class Solution(object):
+    def divide(self, dividend, divisor):
+        d = abs(dividend)
+        dv = abs(divisor)
+        output = 0
+
+        while d >= dv:
+            d -= dv
+            output += 1
+            
+        if (dividend < 0 and divisor >= 0) or (divisor < 0 and dividend >= 0):
+            output = -output
+
+        return output
