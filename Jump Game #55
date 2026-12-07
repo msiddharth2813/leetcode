@@ -1,0 +1,13 @@
+class Solution(object):
+    def canJump(self, nums):
+        i = 0
+        lenArray = len(nums)
+        maxReach = 0
+        
+        while i <= maxReach:
+            maxReach = max(maxReach, i + nums[i])
+            if maxReach >= lenArray - 1:
+                return True
+            i += 1
+        
+        return False
